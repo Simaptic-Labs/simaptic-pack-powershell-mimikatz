@@ -1,4 +1,4 @@
-# empire-pack-powershell-mimikatz
+# simaptic-pack-powershell-mimikatz
 
 Mimikatz credential modules (Benjamin Delpy)
 
