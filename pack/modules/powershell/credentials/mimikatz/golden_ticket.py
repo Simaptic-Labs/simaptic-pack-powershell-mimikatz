@@ -1,9 +1,9 @@
 import logging
 
-from empire.server.core.db.base import SessionLocal
-from empire.server.core.exceptions import ModuleValidationException
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
+from simaptic.server.core.db.base import SessionLocal
+from simaptic.server.core.exceptions import ModuleValidationException
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
 
 log = logging.getLogger(__name__)
 
